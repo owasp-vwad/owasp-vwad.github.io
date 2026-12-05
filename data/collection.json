@@ -4004,6 +4004,30 @@
 		]
 	},
 	{
+		"url": "https://github.com/scopelace/scopelace/tree/main/labs",
+		"name": "ScopeLace Practice Labs",
+		"slug": "scopelace-practice-labs",
+		"collection": [
+			"offline"
+		],
+		"categories": [
+			"single-player",
+			"free-form"
+		],
+		"technology": [
+			"NodeJS"
+		],
+		"references": [
+			{
+				"name": "download",
+				"url": "https://github.com/scopelace/scopelace"
+			}
+		],
+		"author": "ScopeLace",
+		"description": "Five small, deliberately vulnerable local web apps (online shop, multi-company task board, GraphQL publishing platform, e-wallet, file sharing) with 28 planted issues and answer keys, covering access control, business logic, GraphQL and file handling.",
+		"notes": "Needs Node.js and pnpm: run 'pnpm install', then 'pnpm start --lab' (ports 4100-4500). The labs listen on 127.0.0.1 only and use invented data and accounts. Never deploy them publicly."
+	},
+	{
 		"url": "https://github.com/alexcolb/scriptease",
 		"name": "Scriptease",
 		"slug": "scriptease",
