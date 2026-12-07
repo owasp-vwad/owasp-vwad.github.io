@@ -6,6 +6,10 @@ Static GitHub Pages site for the OWASP Vulnerable Web Applications Directory (VW
 
 https://vwad.owasp.org/
 
+## Contributor Recognition
+
+- **Contributor Recognition:** Merged contributions to this repository are eligible for an official verifiable certificate via [OWASP-CRT](https://crt.owasp.org).
+
 ## Build and Preview Locally
 
 From this directory (you should probably use a virtual environment):
