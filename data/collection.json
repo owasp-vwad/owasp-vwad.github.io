@@ -3912,6 +3912,46 @@
 		]
 	},
 	{
+		"url": "https://ratchetstation.dev",
+		"name": "Ratchet Station",
+		"slug": "ratchet-station",
+		"collection": [
+			"online",
+			"container"
+		],
+		"categories": [
+			"ctf",
+			"code-review",
+			"multi-player",
+			"free-form"
+		],
+		"technology": [
+			"TypeScript",
+			"Node.js",
+			"Hono",
+			"SQLite",
+			"Docker"
+		],
+		"references": [
+			{
+				"name": "live",
+				"url": "https://frontier.ratchetstation.dev"
+			},
+			{
+				"name": "download",
+				"url": "https://github.com/Curtis-Thomas/ratchet-station"
+			},
+			{
+				"name": "guide",
+				"url": "https://github.com/Curtis-Thomas/ratchet-station/blob/main/RULES.md"
+			}
+		],
+		"author": "Curtis-Thomas",
+		"description": "An open-source, deliberately vulnerable orbital station with a live target that evolves with its players. Each version hides flags behind OWASP Top 10 (2025) vulnerabilities; the first valid claim takes first blood, the hole is patched, and the next version ships harder.",
+		"notes": "Attack the live frontier only within the rules of engagement (RULES.md). Run any version locally with Docker; local copies carry dummy flags. Old versions are vulnerable by design: never deploy them publicly.",
+		"badge": "Curtis-Thomas/ratchet-station"
+	},
+	{
 		"url": "https://github.com/optiv/rest-api-goat",
 		"name": "REST API Goat",
 		"slug": "rest-api-goat",
