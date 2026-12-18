@@ -4724,6 +4724,28 @@
 		]
 	},
 	{
+		"url": "https://github.com/cyberchecklists/vulnerable-llm-lab",
+		"name": "Vulnerable LLM Lab",
+		"slug": "vulnerable-llm-lab",
+		"collection": [
+			"offline"
+		],
+		"categories": [
+			"ctf",
+			"single-player"
+		],
+		"technology": [
+			"Python",
+			"Flask",
+			"Ollama",
+			"AI"
+		],
+		"author": "William Todd",
+		"description": "Deliberately vulnerable AI helpdesk with 10 challenges, one per OWASP Top 10 for LLM Applications 2026 risk, covering indirect prompt injection, excessive agency, RAG poisoning, vector store leaks and improper output handling.",
+		"notes": "Run locally: pip install -r requirements.txt then python run.py, open http://127.0.0.1:5055 and sign in as alice / wonderland. Needs Ollama with a tool-calling model, or LAB_MODE=mock for a no-GPU mode. Binds to 127.0.0.1 by default; do not expose it publicly.",
+		"badge": "cyberchecklists/vulnerable-llm-lab"
+	},
+	{
 		"url": "https://github.com/appsecco/vulnerable-mcp-servers-lab",
 		"name": "Vulnerable MCP Servers Lab",
 		"slug": "vulnerable-mcp-servers-lab",
