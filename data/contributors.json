@@ -1,5 +1,5 @@
 {
-	"updated": "2026-12-13T13:28:54Z",
+	"updated": "2026-12-20T05:02:18Z",
 	"contributors": [
 		{
 			"login": "kingthorin",
@@ -119,6 +119,10 @@
 		},
 		{
 			"login": "interference-security",
+			"contributions": 1
+		},
+		{
+			"login": "JakeddoT",
 			"contributions": 1
 		},
 		{
