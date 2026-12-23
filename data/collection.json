@@ -4353,6 +4353,46 @@
 		]
 	},
 	{
+		"url": "https://github.com/fernandoconislla/super-insecure-bank",
+		"name": "Super Insecure Bank",
+		"slug": "super-insecure-bank",
+		"collection": [
+			"offline",
+			"container"
+		],
+		"categories": [
+			"single-player",
+			"guided-lessons",
+			"free-form"
+		],
+		"technology": [
+			"Python",
+			"Flask",
+			"SQLite",
+			"Docker",
+			"Nginx",
+			"JavaScript"
+		],
+		"author": "Fernando Conislla",
+		"description": "An intentionally vulnerable, realistic banking web application designed for hands-on web application penetration testing, featuring 19 security labs covering all 10 categories of the OWASP Top 10:2025.",
+		"notes": "Deploy locally with docker compose build then docker compose up. Access http://127.0.0.1:5080 or https://127.0.0.1:5443. Initial credentials: fernando.conislla / password1. Supports HTTP and HTTPS. For educational purposes and authorized security testing only; do not expose to the public internet.",
+		"references": [
+			{
+				"name": "guide",
+				"url": "https://github.com/fernandoconislla/super-insecure-bank/blob/main/WALKTHROUGH.md"
+			},
+			{
+				"name": "preview",
+				"url": "https://github.com/fernandoconislla/super-insecure-bank/blob/main/super_insecure_bank.png"
+			},
+			{
+				"name": "download",
+				"url": "https://github.com/fernandoconislla/super-insecure-bank"
+			}
+		],
+		"badge": "fernandoconislla/super-insecure-bank"
+	},
+	{
 		"url": "https://github.com/Hackmanit/template-injection-playground",
 		"name": "Template Injection Playground",
 		"slug": "template-injection-playground",
