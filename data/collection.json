@@ -1774,6 +1774,37 @@
 		]
 	},
 	{
+		"url": "https://damn.intorandom.com/",
+		"name": "damnWeb",
+		"slug": "damnweb",
+		"collection": [
+			"online",
+			"platform"
+		],
+		"categories": [
+			"single-player",
+			"guided-lessons"
+		],
+		"technology": [
+			"TypeScript",
+			"React",
+			"Next.js"
+		],
+		"references": [
+			{
+				"name": "live",
+				"url": "https://damn.intorandom.com/"
+			},
+			{
+				"name": "guide",
+				"url": "https://damn.intorandom.com/en/guide"
+			}
+		],
+		"author": "intoRandom",
+		"description": "Beginner-friendly web security labs covering all ten categories of the OWASP Top 10:2025. Each lab explains one vulnerability in plain language and lets you exploit it by hand in a simulated vulnerable app that runs entirely in your browser. Available in English and Spanish.",
+		"notes": "No account, credentials, or setup required. The vulnerable backend is simulated in the browser with a Service Worker and a Web Worker, so lab requests never reach a real server and external scanners or proxies will not see them. A built-in interceptor is included to edit requests. Requires a modern browser (tested on Chrome, Brave, and Firefox; Safari not tested yet). Works offline after the first visit. Progress is stored locally in the browser."
+	},
+	{
 		"url": "https://github.com/SunWeb3Sec/DeFiHackLabs",
 		"name": "DeFi Hack Labs",
 		"slug": "defi-hack-labs",
@@ -2977,6 +3008,31 @@
 		]
 	},
 	{
+		"url": "https://github.com/Excession-Labs/mcp-security-fixture",
+		"name": "MCP security fixture",
+		"slug": "mcp-security-fixture",
+		"collection": [
+			"offline"
+		],
+		"categories": [
+			"scanner-test",
+			"single-player"
+		],
+		"technology": [
+			"Python"
+		],
+		"references": [
+			{
+				"name": "download",
+				"url": "https://github.com/Excession-Labs/mcp-security-fixture"
+			}
+		],
+		"author": "Excession Labs",
+		"description": "A small MCP server with vulnerable and fixed modes for tool poisoning, token passthrough, and missing per-user authorization. Client-side tests check each flaw in both modes.",
+		"notes": "Runs on 127.0.0.1 with fake data and keys. Test only this fixture and servers you own.",
+		"badge": "Excession-Labs/mcp-security-fixture"
+	},
+	{
 		"url": "https://docs.rapid7.com/metasploit/metasploitable-2-exploitability-guide/",
 		"name": "Metasploitable 2",
 		"slug": "metasploitable-2",
@@ -3769,6 +3825,39 @@
 			"free-form",
 			"single-player"
 		]
+	},
+	{
+		"url": "https://pwnedlabs.io/explore",
+		"name": "Pwned Labs",
+		"slug": "pwned-labs",
+		"collection": [
+			"online",
+			"platform"
+		],
+		"categories": [
+			"ctf",
+			"single-player",
+			"guided-lessons"
+		],
+		"technology": [
+			"AWS",
+			"Azure",
+			"Entra ID",
+			"Microsoft 365",
+			"Google Cloud",
+			"Kubernetes",
+			"Active Directory",
+			"LLM applications"
+		],
+		"references": [
+			{
+				"name": "guide",
+				"url": "https://pwnedlabs.io/walkthroughs"
+			}
+		],
+		"author": "Pwned Labs",
+		"description": "Hosted hands-on labs for attacking and defending cloud and identity environments: AWS, Azure and Microsoft 365, Google Cloud, Kubernetes, hybrid Active Directory and Entra ID, and AI and LLM applications. Each lab runs in a live environment with an objective and flags to capture.",
+		"notes": "Some labs are free and the rest need a paid subscription; each lab page says which. Everything runs in hosted environments, so there is nothing to deploy."
 	},
 	{
 		"url": "https://github.com/owaspcornucopia/llm-companion-game-master-guide",
@@ -5071,6 +5160,55 @@
 		]
 	},
 	{
+		"url": "https://github.com/cyberdes-security/vulnlm",
+		"name": "VulnLM",
+		"slug": "vulnlm",
+		"collection": [
+			"offline",
+			"container"
+		],
+		"categories": [
+			"code-review",
+			"single-player",
+			"guided-lessons",
+			"scanner-test"
+		],
+		"technology": [
+			"Python",
+			"FastAPI",
+			"PostgreSQL",
+			"SQLite",
+			"Chroma",
+			"Ollama",
+			"Docker",
+			"Nginx",
+			"JavaScript",
+			"HTML",
+			"CSS"
+		],
+		"references": [
+			{
+				"name": "guide",
+				"url": "https://github.com/cyberdes-security/vulnlm/blob/main/docs/walkthrough.md"
+			},
+			{
+				"name": "demo",
+				"url": "https://www.youtube.com/watch?v=ij_xykbbvew"
+			},
+			{
+				"name": "demo",
+				"url": "https://www.youtube.com/watch?v=-1eWSLVzkXI"
+			},
+			{
+				"name": "demo",
+				"url": "https://www.youtube.com/watch?v=Z2v8m_IeIOU"
+			}
+		],
+		"author": "Cyberdes",
+		"description": "Open-source (BSD-3-Clause), intentionally vulnerable local lab for evaluating and learning LLM, multi-agent, and AI application security through real, verifiable side effects on synthetic data. Ships with 44 scenarios and 2 additional controls covering direct, indirect, and multimodal prompt injection, RAG tenant isolation and ranking manipulation, persistent memory poisoning, MCP and tool poisoning, human-approval bypass, model and fine-tuning backdoors, sub-agent delegation, cross-agent covert channels, and classic web application vulnerabilities. Every control can be toggled between vulnerable and protected modes, individually or via OWASP AISVS v1.0 level and chapter presets. Includes a TPR/FPR benchmark runner and integration examples for Promptfoo, Garak, and PyRIT. English and Turkish UI.",
+		"badge": "cyberdes-security/vulnlm"
+	},
+	{
 		"url": "https://github.com/adamdoupe/WackoPicko",
 		"name": "WackoPicko",
 		"slug": "wackopicko",
@@ -5303,6 +5441,39 @@
 			"guided-lessons",
 			"single-player"
 		]
+	},
+	{
+		"url": "https://github.com/TroubieD3v/WebSec-Lab",
+		"name": "WebSec-Lab",
+		"slug": "websec-lab",
+		"collection": [
+			"offline",
+			"container",
+			"platform"
+		],
+		"categories": [
+			"code-review",
+			"single-player",
+			"guided-lessons"
+		],
+		"technology": [
+			"Docker",
+			"Python",
+			"FastAPI",
+			"React",
+			"TypeScript",
+			"SQLite"
+		],
+		"references": [
+			{
+				"name": "docker",
+				"url": "https://github.com/TroubieD3v/WebSec-Lab#quick-start-docker"
+			}
+		],
+		"author": "TroubieD3v",
+		"description": "Interactive web security playground with 12 labs mapped to the OWASP Top 10:2025. Each lab ships a vulnerable and a fixed implementation of the same feature: exploit it, switch to the fixed mode, watch the same attack fail, and let automated checks verify both. Includes code diffs, hints, and an English/Russian interface.",
+		"notes": "Run locally with docker compose up --build, then open http://127.0.0.1:3000. Vulnerable labs are served from a separate isolated origin, and progress is stored locally in SQLite. MIT licensed.",
+		"badge": "TroubieD3v/WebSec-Lab"
 	},
 	{
 		"url": "https://github.com/marmicode/websheep",
