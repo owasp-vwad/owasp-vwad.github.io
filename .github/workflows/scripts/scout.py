@@ -6,6 +6,7 @@ from urllib.parse import urlparse
 from github import Github
 
 SCOUT_SUGGESTED_LIST_PATH = "data/scout_suggested.json"
+ARCHIVED_REPOS_PATH = "data/archived_repos.json"
 
 
 def extract_github_repo(url):
@@ -59,6 +60,21 @@ def load_collection_repos():
                                     repos.add(repo)
     except Exception as e:
         print(f"Warning: Could not load collection.json: {e}")
+    return repos
+
+
+def load_archived_repos():
+    """Load GitHub repos already reviewed and archived in archived_repos.json."""
+    repos = set()
+    try:
+        if os.path.exists(ARCHIVED_REPOS_PATH):
+            with open(ARCHIVED_REPOS_PATH, 'r', encoding='utf-8') as f:
+                for item in json.load(f):
+                    repo = extract_github_repo(item.get('url', ''))
+                    if repo:
+                        repos.add(repo)
+    except Exception as e:
+        print(f"Warning: Could not load {ARCHIVED_REPOS_PATH}: {e}")
     return repos
 
 
@@ -133,15 +149,18 @@ def main():
 
     collection_repos = load_collection_repos()
     suggested_entries, suggested_repos = load_scout_suggested_list()
+    archived_repos = load_archived_repos()
     known = collection_repos | suggested_repos
 
     print(f"Loaded {len(collection_repos)} repositories from collection")
     print(f"Loaded {len(suggested_repos)} previously suggested repositories")
+    print(f"Loaded {len(archived_repos)} archived repositories")
 
     gh = Github(token)
     found = []
     skipped_collection = 0
     skipped_suggested = 0
+    skipped_archived = 0
 
     queries = ["intentionally vulnerable", "deliberately vulnerable web"]
     for query in queries:
@@ -155,6 +174,10 @@ def main():
                 if repo_key in collection_repos:
                     print(f"  Skipping {repo.name} (already in collection)")
                     skipped_collection += 1
+                    continue
+                if repo_key in archived_repos:
+                    print(f"  Skipping {repo.name} (archived)")
+                    skipped_archived += 1
                     continue
                 if repo_key in known:
                     print(f"  Skipping {repo.name} (previously suggested)")
@@ -179,6 +202,7 @@ def main():
         print(f"  New repos found: {len(found)}")
         print(f"  Skipped (in collection): {skipped_collection}")
         print(f"  Skipped (previously suggested): {skipped_suggested}")
+        print(f"  Skipped (archived): {skipped_archived}")
         print("  No issue will be created (no new apps found)")
         return 0
 
@@ -194,6 +218,7 @@ def main():
             'total_found': len(found),
             'skipped_collection': skipped_collection,
             'skipped_suggested': skipped_suggested,
+            'skipped_archived': skipped_archived,
             'repositories': found
         }, f, indent=2)
 
@@ -201,7 +226,8 @@ def main():
     body += "<summary>### Summary</summary>\n\n"
     body += f"- New repositories found: {len(found)}\n"
     body += f"- Already in collection (skipped): {skipped_collection}\n"
-    body += f"- Previously suggested (skipped): {skipped_suggested}\n\n"
+    body += f"- Previously suggested (skipped): {skipped_suggested}\n"
+    body += f"- Archived (skipped): {skipped_archived}\n\n"
     body += "</details>\n\n"
     body += "---\n\n"
 
@@ -235,6 +261,7 @@ def main():
     print(f"  New repos found: {len(found)}")
     print(f"  Skipped (in collection): {skipped_collection}")
     print(f"  Skipped (previously suggested): {skipped_suggested}")
+    print(f"  Skipped (archived): {skipped_archived}")
     return 0
 
 

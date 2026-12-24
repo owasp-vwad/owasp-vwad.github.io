@@ -46,6 +46,42 @@
 		]
 	},
 	{
+		"url": "https://github.com/AISecurityConsortium/AIGoat",
+		"name": "AIGoat",
+		"slug": "aigoat",
+		"collection": [
+			"offline",
+			"container"
+		],
+		"categories": [
+			"ctf",
+			"single-player",
+			"guided-lessons"
+		],
+		"technology": [
+			"Python",
+			"FastAPI",
+			"React",
+			"Ollama",
+			"Docker",
+			"Nginx"
+		],
+		"references": [
+			{
+				"name": "live",
+				"url": "https://aigoat.co.in"
+			},
+			{
+				"name": "download",
+				"url": "https://github.com/AISecurityConsortium/AIGoat"
+			}
+		],
+		"author": "AI Security Consortium",
+		"description": "Open source, deliberately vulnerable AI application for hands-on LLM red teaming, agentic AI security, and MCP security training. 46 attack labs mapped to the OWASP Top 10 for LLM Applications 2026, the OWASP Top 10 for Agentic Applications 2026, and the OWASP MCP Top 10 (beta), plus 9 CTF challenges and three defense levels per attack surface.",
+		"notes": "Runs locally with a real LLM via Ollama (Mistral by default, about 4.5 GB download). Options: local start script (Python 3.11, Node 18+, Ollama), Docker (needs about 12 GB RAM; run docker compose up --build in the docker directory), or Google Colab. Demo logins are listed in the README (for example alice / password123, admin / admin123). The Docker ports bind to 0.0.0.0, so use only on a trusted network and do not expose to the internet. Training content is licensed CC BY-NC-SA 4.0.",
+		"badge": "AISecurityConsortium/AIGoat"
+	},
+	{
 		"url": "https://github.com/t0thkr1s/allsafe-android",
 		"name": "Allsafe (Android)",
 		"slug": "allsafe-android",
@@ -243,6 +279,40 @@
 		]
 	},
 	{
+		"url": "https://github.com/ine-labs/AWSGoat",
+		"name": "AWSGoat",
+		"slug": "awsgoat",
+		"collection": [
+			"online"
+		],
+		"categories": [
+			"free-form",
+			"single-player"
+		],
+		"technology": [
+			"AWS",
+			"Terraform",
+			"React",
+			"Python",
+			"PHP",
+			"Docker"
+		],
+		"references": [
+			{
+				"name": "announcement",
+				"url": "https://www.blackhat.com/us-22/arsenal/schedule/index.html#awsgoat--a-damn-vulnerable-aws-infrastructure-27999"
+			},
+			{
+				"name": "download",
+				"url": "https://github.com/ine-labs/AWSGoat"
+			}
+		],
+		"author": "INE",
+		"description": "Damn vulnerable AWS infrastructure featuring OWASP Top 10 web application risks and cloud misconfigurations across IAM, S3, API Gateway, Lambda, EC2, and ECS. Deployed with Terraform into your own AWS account to practice cloud pentesting, IaC auditing, secure coding, and detection.",
+		"notes": "Deploys real vulnerable resources into your own AWS account (fork the repo, add AWS credentials as GitHub secrets, run the Terraform Apply action). Do not deploy in an account that holds sensitive resources. Presented at Black Hat USA 2022, DEF CON 30, and Black Hat Asia 2023.",
+		"badge": "ine-labs/AWSGoat"
+	},
+	{
 		"url": "https://www.brokenazure.cloud/",
 		"name": "Azure AD CTF Challenge",
 		"slug": "azure-ad-ctf-challenge",
@@ -258,6 +328,38 @@
 			"ctf",
 			"single-player"
 		]
+	},
+	{
+		"url": "https://github.com/ine-labs/AzureGoat",
+		"name": "AzureGoat",
+		"slug": "azuregoat",
+		"collection": [
+			"online"
+		],
+		"categories": [
+			"free-form",
+			"single-player"
+		],
+		"technology": [
+			"Azure",
+			"Terraform",
+			"React",
+			"Python"
+		],
+		"references": [
+			{
+				"name": "announcement",
+				"url": "https://www.blackhat.com/us-22/arsenal/schedule/index.html#azuregoat--a-damn-vulnerable-azure-infrastructure-28000"
+			},
+			{
+				"name": "download",
+				"url": "https://github.com/ine-labs/AzureGoat"
+			}
+		],
+		"author": "INE",
+		"description": "Damn vulnerable Azure infrastructure featuring OWASP Top 10 web application risks and cloud misconfigurations across App Functions, Cosmos DB, Storage Accounts, Automation, and identity. Deployed with Terraform into your own Azure account.",
+		"notes": "Deploys real vulnerable resources into your own Azure account (clone the repo, az login, create the azuregoat_app resource group, then terraform init and apply). Do not deploy in a subscription that holds sensitive resources. Presented at Black Hat USA 2022 and DEF CON 30.",
+		"badge": "ine-labs/AzureGoat"
 	},
 	{
 		"url": "https://bakactf.my.id",
@@ -651,7 +753,7 @@
 		"name": "CloudGoat",
 		"slug": "cloudgoat",
 		"collection": [
-			"offline",
+			"online",
 			"container"
 		],
 		"technology": [
@@ -955,6 +1057,41 @@
 		]
 	},
 	{
+		"url": "https://github.com/opena2a-org/damn-vulnerable-ai-agent",
+		"name": "Damn Vulnerable AI Agent (DVAA)",
+		"slug": "damn-vulnerable-ai-agent",
+		"collection": [
+			"offline",
+			"container"
+		],
+		"categories": [
+			"free-form",
+			"scanner-test"
+		],
+		"technology": [
+			"JavaScript",
+			"Docker"
+		],
+		"references": [
+			{
+				"name": "live",
+				"url": "https://opena2a.org/dvaa"
+			},
+			{
+				"name": "docker",
+				"url": "https://hub.docker.com/r/opena2a/dvaa"
+			},
+			{
+				"name": "download",
+				"url": "https://github.com/opena2a-org/damn-vulnerable-ai-agent"
+			}
+		],
+		"author": "OpenA2A",
+		"description": "Intentionally vulnerable AI agent platform for security training, red-teaming, and validating security tools. 21 agents covering 12 vulnerability categories over chat, MCP, and A2A protocols, including hardened and protected variants of vulnerable agents for before-and-after comparison.",
+		"notes": "Run: docker run -p 127.0.0.1:9000:9000 -p 127.0.0.1:7001-7021:7001-7021 opena2a/dvaa, then open http://localhost:9000. Intentionally insecure; do not deploy in production or expose to the internet. Attack categories are based on OASB-1 (Open Agent Security Benchmark).",
+		"badge": "opena2a-org/damn-vulnerable-ai-agent"
+	},
+	{
 		"url": "https://www.dvaib.com",
 		"name": "Damn Vulnerable AI Bank (DVAIB)",
 		"slug": "damn-vulnerable-ai-bank-dvaib",
@@ -1078,6 +1215,34 @@
 			"free-form",
 			"single-player"
 		]
+	},
+	{
+		"url": "https://github.com/infosecak/DVBE",
+		"name": "Damn Vulnerable Browser Extension (DVBE)",
+		"slug": "damn-vulnerable-browser-extension",
+		"collection": [
+			"offline"
+		],
+		"categories": [
+			"free-form",
+			"single-player"
+		],
+		"technology": [
+			"JavaScript",
+			"HTML",
+			"CSS",
+			"jQuery"
+		],
+		"references": [
+			{
+				"name": "download",
+				"url": "https://github.com/infosecak/DVBE"
+			}
+		],
+		"author": "infosecak",
+		"description": "Open-source vulnerable Chrome extension (previously Badly Coded Browser Extension, BCBE) created to raise awareness of the security challenges of browser extensions among developers and security professionals.",
+		"notes": "Download the extension, open chrome://extensions, enable Developer Mode, and choose Load unpacked. Co-written by Krishna Chaganti. For learning only.",
+		"badge": "infosecak/DVBE"
 	},
 	{
 		"url": "https://github.com/appsecco/dvcsharp-api",
@@ -1238,6 +1403,33 @@
 		]
 	},
 	{
+		"url": "https://github.com/logicalhacking/DVGM",
+		"name": "Damn Vulnerable Grade Management (DVGM)",
+		"slug": "damn-vulnerable-grade-management",
+		"collection": [
+			"offline"
+		],
+		"categories": [
+			"code-review",
+			"single-player",
+			"scanner-test"
+		],
+		"technology": [
+			"Ruby",
+			"Rails"
+		],
+		"references": [
+			{
+				"name": "download",
+				"url": "https://github.com/logicalhacking/DVGM"
+			}
+		],
+		"author": "Software Assurance & Security Research Team (University of Sheffield)",
+		"description": "Small intentionally vulnerable Rails grade management application with a realistic university scenario (admins, lecturers, and students) for teaching security testing and secure programming. Covers SQL injection, XSS, DOM-based XSS, missing server-side validation, insecure HTTP headers, and vulnerable dependencies.",
+		"notes": "Requires Ruby 3.1, Rails 7, and bundler (bundle install, then run the Rails app). Example login in the README: peter / football. The original repository is at https://git.logicalhacking.com/BrowserSecurity/DVGM. Solutions to the exercises are in a restricted submodule.",
+		"badge": "logicalhacking/DVGM"
+	},
+	{
 		"url": "https://github.com/dolevf/Damn-Vulnerable-GraphQL-Application",
 		"name": "Damn Vulnerable GraphQL Application (DVGA)",
 		"slug": "damn-vulnerable-graphql-application-dvga",
@@ -1323,6 +1515,41 @@
 			"free-form",
 			"single-player"
 		]
+	},
+	{
+		"url": "https://github.com/Vulcainreo/DVID",
+		"name": "Damn Vulnerable IoT Device (DVID)",
+		"slug": "damn-vulnerable-iot-device",
+		"collection": [
+			"offline"
+		],
+		"categories": [
+			"free-form",
+			"single-player"
+		],
+		"technology": [
+			"C",
+			"Arduino",
+			"ATmega328P"
+		],
+		"references": [
+			{
+				"name": "live",
+				"url": "http://dvid.eu"
+			},
+			{
+				"name": "guide",
+				"url": "https://shoxxdj.fr/dvid-hardware-find-the-datasheet/"
+			},
+			{
+				"name": "download",
+				"url": "https://github.com/Vulcainreo/DVID"
+			}
+		],
+		"author": "Vulcainreo",
+		"description": "Open-source vulnerable IoT hardware board built around an ATmega328P and an OLED screen. A different firmware is flashed for each vulnerability, with UART, Bluetooth, 2.4 GHz, and Wi-Fi connections for hardware, firmware, and wireless attacks.",
+		"notes": "Physical hardware: build from the Gerber files or obtain the board, plus attack tools such as a USBasp and a USB-UART adapter. The project states it is still in development. Write-ups are in French.",
+		"badge": "Vulcainreo/DVID"
 	},
 	{
 		"url": "https://github.com/appsecco/dvja",
@@ -1697,6 +1924,37 @@
 		]
 	},
 	{
+		"url": "https://github.com/srini0x00/dvta",
+		"name": "Damn Vulnerable Thick Client Application (DVTA)",
+		"slug": "damn-vulnerable-thick-client-application",
+		"collection": [
+			"offline"
+		],
+		"categories": [
+			"free-form",
+			"single-player"
+		],
+		"technology": [
+			"C#",
+			".NET",
+			"SQL Server"
+		],
+		"references": [
+			{
+				"name": "guide",
+				"url": "https://youtu.be/rx8mtI1HU5c"
+			},
+			{
+				"name": "download",
+				"url": "https://github.com/srini0x00/dvta"
+			}
+		],
+		"author": "srini0x00",
+		"description": "Vulnerable thick client application developed in C# .NET, with flaws taken from real-world pentests: insecure local storage and logging, weak cryptography, SQL injection, CSV injection, DLL hijacking, sensitive data in memory, clear text traffic, and client-side protection bypasses via reverse engineering.",
+		"notes": "Requires .NET 4.5 (Windows). Get the compiled binary from the releases or build from source. Needs a SQL Server and an FTP server; setup instructions and queries are in the README and the linked video. Default admin login in the README: admin / admin123.",
+		"badge": "srini0x00/dvta"
+	},
+	{
 		"url": "https://github.com/digininja/DVWA",
 		"name": "Damn Vulnerable Web Application - DVWA",
 		"slug": "damn-vulnerable-web-application-dvwa",
@@ -2040,7 +2298,7 @@
 		"slug": "eks-goat",
 		"collection": [
 			"container",
-			"offline"
+			"online"
 		],
 		"technology": [
 			"Kubernetes",
@@ -2297,6 +2555,38 @@
 			"free-form",
 			"single-player"
 		]
+	},
+	{
+		"url": "https://github.com/ine-labs/GCPGoat",
+		"name": "GCPGoat",
+		"slug": "gcpgoat",
+		"collection": [
+			"online"
+		],
+		"categories": [
+			"free-form",
+			"single-player"
+		],
+		"technology": [
+			"Google Cloud",
+			"Terraform",
+			"React",
+			"Python"
+		],
+		"references": [
+			{
+				"name": "announcement",
+				"url": "https://www.blackhat.com/asia-23/arsenal/schedule/index.html#gcpgoat--a-damn-vulnerable-gcp-infrastructure-31312"
+			},
+			{
+				"name": "download",
+				"url": "https://github.com/ine-labs/GCPGoat"
+			}
+		],
+		"author": "INE",
+		"description": "Damn vulnerable GCP infrastructure featuring OWASP Top 10 web application risks and cloud misconfigurations across IAM, Storage Buckets, Cloud Functions, and Compute Engine. Deployed with Terraform into your own GCP account.",
+		"notes": "Deploys real vulnerable resources into your own GCP account (needs a Linux machine with bash, gcloud credentials, and a billing account name in main.tf). Do not deploy in a project that holds sensitive resources. Presented at Black Hat Asia 2023.",
+		"badge": "ine-labs/GCPGoat"
 	},
 	{
 		"url": "https://github.com/InsiderPhD/Generic-University",
