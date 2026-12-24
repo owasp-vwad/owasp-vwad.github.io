@@ -106,5 +106,35 @@
     "name": "Security Tweets",
     "date": "2026-10-26",
     "notes": "Removed after automated link check and manual validation."
+  },
+  {
+    "url": "https://github.com/guilleiguaran/dvra",
+    "name": "Damn Vulnerable Ruby on Rails (DVRA)",
+    "date": "2026-12-24",
+    "notes": "Reviewed for consideration (issue #76); not added. No activity since 2012."
+  },
+  {
+    "url": "https://github.com/m6a-UdS/dvca",
+    "name": "Damn Vulnerable Cloud Application (DVCA)",
+    "date": "2026-12-24",
+    "notes": "Reviewed for consideration (issue #76); not added. No activity since 2018."
+  },
+  {
+    "url": "https://github.com/vianasw/dvwps",
+    "name": "Damn Vulnerable WordPress Site (DVWPS)",
+    "date": "2026-12-24",
+    "notes": "Reviewed for consideration (issue #76); not added. Dated technology stack and no recent activity."
+  },
+  {
+    "url": "https://github.com/praetorian-inc/DVRF",
+    "name": "Damn Vulnerable Router Firmware (DVRF)",
+    "date": "2026-12-24",
+    "notes": "Reviewed for consideration (issue #76); not added. Repository is archived."
+  },
+  {
+    "url": "https://github.com/logicalhacking/DVHMA",
+    "name": "Damn Vulnerable Hybrid Mobile App (DVHMA)",
+    "date": "2026-12-24",
+    "notes": "Reviewed for consideration (issue #76); not added. No activity since 2018."
   }
 ]
