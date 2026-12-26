@@ -512,6 +512,30 @@
 		"notes": "Available in English, Polish, German, Spanish and Russian."
 	},
 	{
+		"url": "https://github.com/dmar1313/break-the-grader",
+		"name": "Break the Grader",
+		"slug": "break-the-grader",
+		"collection": [
+			"offline",
+			"platform"
+		],
+		"categories": [
+			"ctf",
+			"single-player",
+			"free-form"
+		],
+		"references": [
+			{
+				"name": "download",
+				"url": "https://github.com/dmar1313/break-the-grader"
+			}
+		],
+		"author": "Dillon Marshall (dmar1313)",
+		"badge": "dmar1313/break-the-grader",
+		"description": "Open-source challenge where you audit a fake company and try to break the grading engine that scores your findings. This is not a classic vulnerable web app: the intentionally flawed component is the grading logic, and the exercise is to find where the grader incorrectly credits or misses findings.",
+		"notes": "Runs locally from the repository; no signup required. A demo receipt is not a qualification."
+	},
+	{
 		"url": "https://sechow.com/bricks/index.html",
 		"name": "Bricks",
 		"slug": "bricks",
