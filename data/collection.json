@@ -3178,6 +3178,28 @@
 		]
 	},
 	{
+		"url": "https://labs.kagex.ai/",
+		"name": "KageX FreakLabs",
+		"slug": "kagex-freaklabs",
+		"collection": [
+			"online",
+			"platform"
+		],
+		"technology": [
+			"LLM",
+			"RAG",
+			"Agent"
+		],
+		"author": "KageX",
+		"description": "Browser labs with deliberately vulnerable LLM apps, RAG systems and AI agents, each in a private sandbox. 30 labs with flags to capture, and 54 lessons.",
+		"notes": "2 labs and the first 12 lessons are free, and the rest need a paid subscription. The labs need a free account. Everything runs in hosted sandboxes, so there is nothing to deploy.",
+		"categories": [
+			"ctf",
+			"single-player",
+			"guided-lessons"
+		]
+	},
+	{
 		"url": "https://github.com/raesene/kube_security_lab",
 		"name": "Kubernetes Infrastructure Pentest Lab",
 		"slug": "kubernetes-infrastructure-pentest-lab",
@@ -4157,7 +4179,7 @@
 			"Google Cloud",
 			"Kubernetes",
 			"Active Directory",
-			"LLM applications"
+			"LLM"
 		],
 		"references": [
 			{
