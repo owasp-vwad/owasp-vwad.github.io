@@ -3186,9 +3186,9 @@
 			"platform"
 		],
 		"technology": [
-			"LLM applications",
+			"LLM",
 			"RAG",
-			"AI agents"
+			"Agent"
 		],
 		"author": "KageX",
 		"description": "Browser labs with deliberately vulnerable LLM apps, RAG systems and AI agents, each in a private sandbox. 30 labs with flags to capture, and 54 lessons.",
@@ -4179,7 +4179,7 @@
 			"Google Cloud",
 			"Kubernetes",
 			"Active Directory",
-			"LLM applications"
+			"LLM"
 		],
 		"references": [
 			{
