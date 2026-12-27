@@ -80,7 +80,7 @@
 		"description": "Open source, deliberately vulnerable AI application for hands-on LLM red teaming, agentic AI security, and MCP security training. 46 attack labs mapped to the OWASP Top 10 for LLM Applications 2026, the OWASP Top 10 for Agentic Applications 2026, and the OWASP MCP Top 10 (beta), plus 9 CTF challenges and three defense levels per attack surface.",
 		"notes": "Runs locally with a real LLM via Ollama (Mistral by default, about 4.5 GB download). Options: local start script (Python 3.11, Node 18+, Ollama), Docker (needs about 12 GB RAM; run docker compose up --build in the docker directory), or Google Colab. Demo logins are listed in the README (for example alice / password123, admin / admin123). The Docker ports bind to 0.0.0.0, so use only on a trusted network and do not expose to the internet. Training content is licensed CC BY-NC-SA 4.0.",
 		"badge": "AISecurityConsortium/AIGoat",
-		"stars": 608,
+		"stars": 635,
 		"last_contributed": "2026-10-10T05:21:40Z"
 	},
 	{
@@ -125,7 +125,7 @@
 		"notes": "APK from releases page; install on device or emulator (enable Unknown Sources). Covers root/emulator detection, insecure storage, input validation (XSS, SQLi, WebView, QR), unprotected components, certificate pinning, and more.",
 		"author": "satishpatnayak",
 		"badge": "satishpatnayak/AndroGoat",
-		"stars": 426,
+		"stars": 428,
 		"last_contributed": "2025-11-22T05:07:26Z",
 		"categories": [
 			"free-form",
@@ -313,7 +313,7 @@
 		"description": "Damn vulnerable AWS infrastructure featuring OWASP Top 10 web application risks and cloud misconfigurations across IAM, S3, API Gateway, Lambda, EC2, and ECS. Deployed with Terraform into your own AWS account to practice cloud pentesting, IaC auditing, secure coding, and detection.",
 		"notes": "Deploys real vulnerable resources into your own AWS account (fork the repo, add AWS credentials as GitHub secrets, run the Terraform Apply action). Do not deploy in an account that holds sensitive resources. Presented at Black Hat USA 2022, DEF CON 30, and Black Hat Asia 2023.",
 		"badge": "ine-labs/AWSGoat",
-		"stars": 2070,
+		"stars": 2071,
 		"last_contributed": "2026-11-04T12:56:20Z"
 	},
 	{
@@ -533,7 +533,9 @@
 		"author": "Dillon Marshall (dmar1313)",
 		"badge": "dmar1313/break-the-grader",
 		"description": "Open-source challenge where you audit a fake company and try to break the grading engine that scores your findings. This is not a classic vulnerable web app: the intentionally flawed component is the grading logic, and the exercise is to find where the grader incorrectly credits or misses findings.",
-		"notes": "Runs locally from the repository; no signup required. A demo receipt is not a qualification."
+		"notes": "Runs locally from the repository; no signup required. A demo receipt is not a qualification.",
+		"stars": 1,
+		"last_contributed": "2026-12-25T23:04:38Z"
 	},
 	{
 		"url": "https://sechow.com/bricks/index.html",
@@ -771,7 +773,7 @@
 		"description": "Deliberately vulnerable CI/CD environment. 11 challenges covering OWASP Top 10 CI/CD Security Risks; Gitea, Jenkins, GitLab, LocalStack, CTFd. Learn and practice CI/CD security through real pipelines; capture the flags.",
 		"notes": "docker compose up -d; allow ~5 min for setup. CTFd at http://localhost:8000 (alice/alice); Jenkins 8080, Gitea 3000, GitLab 4000.",
 		"badge": "cider-security-research/cicd-goat",
-		"stars": 2340,
+		"stars": 2341,
 		"last_contributed": "2024-07-11T13:31:30Z",
 		"categories": [
 			"ctf",
@@ -808,7 +810,7 @@
 		"description": "Rhino Security Labs' \"Vulnerable by Design\" cloud deployment tool. CTF-style scenarios: create and complete scenarios in AWS (and Azure); explore the environment, identify vulnerabilities, and exploit to the goal. Modular; each scenario can be started, reset, or shut down independently.",
 		"notes": "Do not deploy in production or alongside sensitive resources. Requires Python 3.9+, Terraform, AWS CLI, Azure CLI (for Azure scenarios). Linux/macOS.",
 		"badge": "RhinoSecurityLabs/cloudgoat",
-		"stars": 3840,
+		"stars": 3846,
 		"last_contributed": "2026-11-19T15:16:01Z",
 		"categories": [
 			"ctf",
@@ -876,7 +878,7 @@
 		"author": "OWASP",
 		"description": "crAPI (Completely Ridiculous API) simulates an API-driven, microservice-based web application for vehicle owners. An intentionally vulnerable API focusing on the OWASP Top 10 for APIs for teaching, learning, and practicing API security; challenges are based on real-life vulnerabilities found in APIs of large companies.",
 		"badge": "OWASP/crAPI",
-		"stars": 1694,
+		"stars": 1697,
 		"last_contributed": "2026-12-16T10:11:03Z",
 		"categories": [
 			"free-form",
@@ -959,7 +961,7 @@
 		"notes": "Download and extract a student kit or the repository. The browser-only lesson runs from exercises/04-browser-security-basics/student/index.html without installation. For lessons 05-07, run node server.mjs from the lesson's student directory with Node.js 22+ and visit http://127.0.0.1:3000. Run only one lesson server at a time. Intentionally insecure; use locally for education and do not deploy publicly.",
 		"badge": "sonukapoor/cve-lite-classroom",
 		"stars": 8,
-		"last_contributed": "2026-12-21T01:03:51Z",
+		"last_contributed": "2026-12-24T20:51:37Z",
 		"categories": [
 			"guided-lessons",
 			"code-review",
@@ -1121,7 +1123,7 @@
 		"notes": "Run: docker run -p 127.0.0.1:9000:9000 -p 127.0.0.1:7001-7021:7001-7021 opena2a/dvaa, then open http://localhost:9000. Intentionally insecure; do not deploy in production or expose to the internet. Attack categories are based on OASB-1 (Open Agent Security Benchmark).",
 		"badge": "opena2a-org/damn-vulnerable-ai-agent",
 		"stars": 158,
-		"last_contributed": "2026-11-19T13:48:12Z"
+		"last_contributed": "2026-12-27T02:52:55Z"
 	},
 	{
 		"url": "https://www.dvaib.com",
@@ -1328,7 +1330,7 @@
 		"author": "The Red Guild",
 		"badge": "theredguild/damn-vulnerable-defi",
 		"description": "Perhaps the most sophisticated vulnerable set of Solidity smart contracts ever witnessed, it features flashloans, price oracles, governance, NFTs, DEXs, lending pools, smart contract wallets, timelocks, vaults, meta-transactions, token distributions, upgradeability and more.",
-		"stars": 1391,
+		"stars": 1392,
 		"last_contributed": "2025-03-21T11:25:21Z",
 		"categories": [
 			"free-form",
@@ -1487,7 +1489,7 @@
 		"description": "Intentionally vulnerable implementation of Facebook's GraphQL technology for learning and practicing GraphQL security. Deliberately weak and insecure; provides a safe environment to attack a GraphQL application. Supports queries, mutations, subscriptions; includes DoS, injection, code execution, authorization bypass, and other scenarios. Beginner and Expert modes.",
 		"notes": "Do not deploy on Internet-facing servers. Default listen: 127.0.0.1. Port 5013.",
 		"badge": "dolevf/Damn-Vulnerable-GraphQL-Application",
-		"stars": 1724,
+		"stars": 1725,
 		"last_contributed": "2025-05-24T16:37:37Z",
 		"categories": [
 			"free-form",
@@ -1639,7 +1641,7 @@
 		],
 		"author": "Reversec Labs",
 		"badge": "ReversecLabs/damn-vulnerable-llm-agent",
-		"stars": 565,
+		"stars": 566,
 		"last_contributed": "2025-06-25T13:58:42Z",
 		"categories": [
 			"ctf",
@@ -1665,7 +1667,7 @@
 		"description": "Deliberately vulnerable MCP server for learning security vulnerabilities in Model Context Protocol implementations. Contains 10 challenges (easy/medium/hard) covering prompt injection, tool poisoning, excessive permissions, rug pull attacks, tool shadowing, indirect prompt injection, token theft, malicious code execution, and remote access control.",
 		"notes": "Docker: docker build -t dvmcp . && docker run -p 9001-9010:9001-9010 dvmcp. Not stable on Windows without Docker.",
 		"badge": "harishsg993010/damn-vulnerable-MCP-server",
-		"stars": 1399,
+		"stars": 1397,
 		"last_contributed": "2026-11-01T17:05:55Z",
 		"categories": [
 			"guided-lessons",
@@ -2016,7 +2018,7 @@
 		"description": "A PHP/MariaDB web application that is damn vulnerable. Aids security professionals to test their skills and tools in a legal environment, helps web developers understand securing web applications, and aids students and teachers to learn about web application security in a controlled environment. Practice common web vulnerabilities with various difficulty levels.",
 		"notes": "Do not deploy to Internet-facing servers. Recommended: run in a VM with NAT networking (e.g. VirtualBox, VMware).",
 		"badge": "ethicalhack3r/DVWA",
-		"stars": 14225,
+		"stars": 14230,
 		"last_contributed": "2026-12-11T09:37:04Z",
 		"categories": [
 			"free-form",
@@ -2124,8 +2126,8 @@
 		"author": "SunSec",
 		"badge": "SunWeb3Sec/DeFiHackLabs",
 		"notes": "Reproduce DeFi hacked incidents using Foundry.",
-		"stars": 6872,
-		"last_contributed": "2026-12-24T03:02:32Z",
+		"stars": 6898,
+		"last_contributed": "2026-12-27T03:04:27Z",
 		"categories": [
 			"free-form",
 			"single-player"
@@ -2155,7 +2157,7 @@
 		"author": "Payatu",
 		"description": "DIVA (Damn Insecure and Vulnerable App) is an intentionally vulnerable Android application designed to help security professionals and developers learn about Android security vulnerabilities.",
 		"badge": "payatu/diva-android",
-		"stars": 1192,
+		"stars": 1195,
 		"last_contributed": "2016-01-15T10:13:59Z",
 		"categories": [
 			"free-form",
@@ -2325,7 +2327,7 @@
 		],
 		"author": "Kohei Tamura",
 		"badge": "k-tamura/easybuggy",
-		"stars": 260,
+		"stars": 261,
 		"last_contributed": "2026-01-11T15:02:25Z",
 		"categories": [
 			"free-form",
@@ -2534,7 +2536,7 @@
 		],
 		"author": "Orange-Cyberdefense",
 		"badge": "Orange-Cyberdefense/GOAD",
-		"stars": 8913,
+		"stars": 8925,
 		"last_contributed": "2026-10-23T22:21:10Z",
 		"categories": [
 			"free-form",
@@ -2627,7 +2629,7 @@
 		"description": "Damn vulnerable GCP infrastructure featuring OWASP Top 10 web application risks and cloud misconfigurations across IAM, Storage Buckets, Cloud Functions, and Compute Engine. Deployed with Terraform into your own GCP account.",
 		"notes": "Deploys real vulnerable resources into your own GCP account (needs a Linux machine with bash, gcloud credentials, and a billing account name in main.tf). Do not deploy in a project that holds sensitive resources. Presented at Black Hat Asia 2023.",
 		"badge": "ine-labs/GCPGoat",
-		"stars": 473,
+		"stars": 474,
 		"last_contributed": "2024-10-29T09:48:13Z"
 	},
 	{
@@ -3098,7 +3100,7 @@
 		"notes": "Run: docker compose up -d (image: ghcr.io/croesus-k/injectarena) or npm start; requires Node.js >= 22.13 for node:sqlite. BYOK: the operator supplies an OpenAI-compatible API key server-side. Warning: do not deploy publicly with a paid key. Judging is deterministic code — no LLM-as-judge.",
 		"badge": "Croesus-K/InjectArena",
 		"last_contributed": "2026-12-20T09:47:11Z",
-		"stars": 2
+		"stars": 3
 	},
 	{
 		"url": "https://github.com/omerlh/insecure-deserialisation-net-poc",
@@ -3142,7 +3144,7 @@
 		"author": "Dinesh Shetty",
 		"description": "Vulnerable Android application for security enthusiasts and developers to learn about Android insecurities. Showcases various security vulnerabilities in Android banking applications.",
 		"badge": "dineshshetty/Android-InsecureBankv2",
-		"stars": 1495,
+		"stars": 1496,
 		"last_contributed": "2019-11-21T15:29:07Z",
 		"categories": [
 			"free-form",
@@ -3264,7 +3266,7 @@
 		"author": "Kubernetes Security Team",
 		"description": "Interactive workshop covering Kubernetes security best practices",
 		"badge": "madhuakula/kubernetes-goat",
-		"stars": 5980,
+		"stars": 5984,
 		"last_contributed": "2026-04-16T22:11:11Z",
 		"categories": [
 			"free-form",
@@ -3434,7 +3436,7 @@
 			}
 		],
 		"badge": "rapid7/metasploitable3",
-		"stars": 5825,
+		"stars": 5828,
 		"last_contributed": "2025-02-13T14:49:36Z",
 		"categories": [
 			"free-form",
@@ -3482,7 +3484,7 @@
 		"notes": "Downloads: GitHub OWASP/mastg Crackmes (Android UnCrackable L1–L4, DRM; iOS UnCrackable L1–L2). Overview: https://mas.owasp.org/crackmes/.",
 		"author": "OWASP",
 		"badge": "OWASP/owasp-mstg",
-		"stars": 13421,
+		"stars": 13431,
 		"last_contributed": "2026-12-21T12:25:41Z",
 		"categories": [
 			"free-form",
@@ -3514,7 +3516,7 @@
 		],
 		"author": "OWASP",
 		"badge": "OWASP/MASTG-Hacking-Playground",
-		"stars": 714,
+		"stars": 716,
 		"last_contributed": "2022-10-31T17:03:31Z",
 		"categories": [
 			"free-form",
@@ -3543,7 +3545,7 @@
 		],
 		"description": "OWASP Mutillidae II is a free, open-source, deliberately vulnerable web application providing a target for web-security training. Easy-to-use web hacking environment for labs, security enthusiasts, classrooms, CTF, and vulnerability assessment tools. Contains dozens of vulnerabilities and hints; covers OWASP Top Ten 2007–2017. Installable on LAMP, WAMP, XAMPP; pre-installed on SamuraiWTF and OWASP BWA.",
 		"badge": "webpwnized/mutillidae",
-		"stars": 1540,
+		"stars": 1539,
 		"last_contributed": "2026-09-24T23:04:06Z",
 		"categories": [
 			"free-form",
@@ -3642,7 +3644,7 @@
 		"description": "Provides an environment to learn how OWASP Top 10 security risks apply to web applications developed using Node.js and how to effectively address them. Includes a tutorial page and a vulnerable app to exploit and fix.",
 		"notes": "Default accounts: admin/Admin_123; user1/User1_123, user2/User2_123. Requires MongoDB (local or Atlas).",
 		"badge": "OWASP/NodeGoat",
-		"stars": 2094,
+		"stars": 2096,
 		"last_contributed": "2023-06-21T07:23:23Z",
 		"categories": [
 			"guided-lessons",
@@ -3755,7 +3757,7 @@
 		"author": "kOaDT",
 		"notes": "Intentionally vulnerable e-commerce application with CTF challenges. Covers OWASP Top 10, API security flaws, and modern frontend attack vectors. Quick setup via npx create-oss-store.",
 		"badge": "kOaDT/oss-oopssec-store",
-		"stars": 69,
+		"stars": 70,
 		"last_contributed": "2026-12-23T18:36:42Z"
 	},
 	{
@@ -3904,7 +3906,7 @@
 		"author": "OWASP",
 		"description": "Probably the most modern and sophisticated insecure web application. For use in security trainings, awareness demos, CTFs and as a guinea pig for security tools. Encompasses vulnerabilities from the entire OWASP Top Ten along with many other security flaws found in real-world applications. Written in Node.js, Express and Angular.",
 		"badge": "juice-shop/juice-shop",
-		"stars": 14869,
+		"stars": 14887,
 		"last_contributed": "2026-12-19T07:11:23Z",
 		"categories": [
 			"ctf",
@@ -3968,7 +3970,7 @@
 		"author": "Karan Preet Singh Sasan",
 		"badge": "SasanLabs/VulnerableApp",
 		"stars": 488,
-		"last_contributed": "2026-12-24T10:01:14Z",
+		"last_contributed": "2026-12-26T09:39:12Z",
 		"categories": [
 			"scanner-test",
 			"single-player"
@@ -4640,8 +4642,8 @@
 		"author": "OWASP",
 		"description": "Web and mobile application security training platform designed to foster and improve security awareness. Presents security risk concepts in lessons followed by challenges; utilizes the OWASP Top Ten as a challenge test bed. Real vulnerabilities with dampened impact. Supports CTF, Open Floor, and Tournament modes; highly configurable for single user, classroom, or online competition.",
 		"badge": "OWASP/SecurityShepherd",
-		"stars": 1475,
-		"last_contributed": "2026-12-24T16:46:20Z",
+		"stars": 1476,
+		"last_contributed": "2026-12-24T19:55:45Z",
 		"categories": [
 			"ctf",
 			"guided-lessons",
@@ -4763,7 +4765,7 @@
 			}
 		],
 		"badge": "Audi-1/sqli-labs",
-		"stars": 5887,
+		"stars": 5889,
 		"last_contributed": "2014-10-31T19:10:23Z",
 		"categories": [
 			"free-form",
@@ -5044,7 +5046,7 @@
 		"description": "Vulnerable Adversely Programmed Interface: self-hostable API that mimics OWASP API Top 10 through exercises. PHP/Laravel; Postman collection and docs at http://localhost/vapi/.",
 		"notes": "Import vapi.sql into MySQL; configure vapi/.env. docker-compose up -d or php artisan serve.",
 		"badge": "roottusk/vapi",
-		"stars": 1355,
+		"stars": 1354,
 		"last_contributed": "2026-12-19T22:54:18Z",
 		"categories": [
 			"free-form",
@@ -5252,7 +5254,7 @@
 		"description": "Collection of intentionally vulnerable MCP server implementations for security training. Covers path traversal, unsandboxed code execution, indirect prompt injection (local and remote), malicious code execution via eval, instruction injection, namespace typosquatting, outdated package supply chain risk, and secrets/PII exposure.",
 		"notes": "Do not run outside a controlled lab environment; several servers make outbound network calls.",
 		"badge": "appsecco/vulnerable-mcp-servers-lab",
-		"stars": 289,
+		"stars": 290,
 		"last_contributed": "2025-12-18T12:07:46Z",
 		"categories": [
 			"free-form",
@@ -5762,8 +5764,8 @@
 		"description": "A deliberately insecure application that allows developers to test vulnerabilities commonly found in Java-based applications that use common and popular open source components. De facto interactive teaching environment for web application security; lessons cover the OWASP Top 10 and more.",
 		"notes": "Default configuration binds to localhost. Disconnect from the Internet while using. For educational use only.",
 		"badge": "WebGoat/WebGoat",
-		"stars": 9547,
-		"last_contributed": "2026-12-20T14:06:42Z",
+		"stars": 9549,
+		"last_contributed": "2026-12-26T20:37:06Z",
 		"categories": [
 			"guided-lessons",
 			"single-player"
@@ -6006,8 +6008,8 @@
 		"description": "OWASP game with real-life examples of how not to store secrets. Each example is a challenge solved with various tools and techniques; solving them helps recognize common mistakes and reflect on secrets management. 60 challenges; examine source code, config files, Docker containers, and cloud deployments to discover intentionally hidden secrets.",
 		"notes": "Heroku demo: wrongsecrets.herokuapp.com. Full experience via Docker; cloud and Kubernetes exercises need advanced setup. CTF/multiplayer support via https://github.com/OWASP/wrongsecrets-ctf-party.",
 		"badge": "OWASP/wrongsecrets",
-		"stars": 1488,
-		"last_contributed": "2026-12-23T07:48:53Z",
+		"stars": 1489,
+		"last_contributed": "2026-12-25T18:33:10Z",
 		"categories": [
 			"code-review",
 			"ctf",
