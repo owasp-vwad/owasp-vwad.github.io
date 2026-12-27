@@ -512,32 +512,6 @@
 		"notes": "Available in English, Polish, German, Spanish and Russian."
 	},
 	{
-		"url": "https://github.com/dmar1313/break-the-grader",
-		"name": "Break the Grader",
-		"slug": "break-the-grader",
-		"collection": [
-			"offline",
-			"platform"
-		],
-		"categories": [
-			"ctf",
-			"single-player",
-			"free-form"
-		],
-		"references": [
-			{
-				"name": "download",
-				"url": "https://github.com/dmar1313/break-the-grader"
-			}
-		],
-		"author": "Dillon Marshall (dmar1313)",
-		"badge": "dmar1313/break-the-grader",
-		"description": "Open-source challenge where you audit a fake company and try to break the grading engine that scores your findings. This is not a classic vulnerable web app: the intentionally flawed component is the grading logic, and the exercise is to find where the grader incorrectly credits or misses findings.",
-		"notes": "Runs locally from the repository; no signup required. A demo receipt is not a qualification.",
-		"stars": 1,
-		"last_contributed": "2026-12-25T23:04:38Z"
-	},
-	{
 		"url": "https://sechow.com/bricks/index.html",
 		"name": "Bricks",
 		"slug": "bricks",
@@ -582,7 +556,7 @@
 			"Swagger",
 			"GraphQL"
 		],
-		"description": "A broken application — very vulnerable. Benchmark app using modern technologies and a set of common security vulnerabilities. React web client and API; Node.js server serves the client and provides both OpenAPI and GraphQL endpoints.",
+		"description": "A broken application \u2014 very vulnerable. Benchmark app using modern technologies and a set of common security vulnerabilities. React web client and API; Node.js server serves the client and provides both OpenAPI and GraphQL endpoints.",
 		"notes": "Run via docker compose. App and API at http://localhost:3000. Swagger UI http://localhost:3000/swagger, Swagger JSON http://localhost:3000/swagger-json, GraphiQL http://localhost:3000/graphiql.",
 		"references": [
 			{
@@ -1947,7 +1921,7 @@
 		"technology": [
 			"PHP"
 		],
-		"description": "Short and simple vulnerable PHP web application that naïve scanners found to be perfectly safe.",
+		"description": "Short and simple vulnerable PHP web application that na\u00efve scanners found to be perfectly safe.",
 		"references": [
 			{
 				"name": "download",
@@ -2471,7 +2445,7 @@
 				"url": "https://hub.docker.com/r/cbeltranh/faultshop"
 			}
 		],
-		"author": "Cesar R. Beltrán-Hernández",
+		"author": "Cesar R. Beltr\u00e1n-Hern\u00e1ndez",
 		"description": "Intentionally vulnerable online store for ethical web hacking practice. Based on the OWASP Top 10:2025 and OWASP API Security Top 10:2023, with 18 documented vulnerabilities (SQLi, XSS, IDOR, SSRF, JWT, CSRF, mass assignment and more), a vulnerable REST API and a built-in MailHog server for password reset attacks.",
 		"notes": "Start with docker compose up -d. FaultShop on http://localhost:5000/, MailHog on http://localhost:8025/. Test users: admin / admin123, carlos / password1. Reset the lab at /setup. Do not expose to public networks.",
 		"badge": "CesarBeltran/faultshop",
@@ -2648,7 +2622,7 @@
 			"MySQL",
 			"Laravel"
 		],
-		"description": "Vulnerable Laravel API themed as Generic University's \"under construction\" student grades tool; used for demos and aligned to OWASP API Security Top 10. Not a CTF—bugs are clear and not hidden. Covers Broken Object Level Authorization, Broken User Authentication, Excessive Data Exposure, Broken Function Level Authorization, Mass Assignment, Security Misconfiguration.",
+		"description": "Vulnerable Laravel API themed as Generic University's \"under construction\" student grades tool; used for demos and aligned to OWASP API Security Top 10. Not a CTF\u2014bugs are clear and not hidden. Covers Broken Object Level Authorization, Broken User Authentication, Excessive Data Exposure, Broken Function Level Authorization, Mass Assignment, Security Misconfiguration.",
 		"notes": "Bug bounty scenario: *.genericuniversity.ac.uk in scope (fictional). Docker. See OWASP API Top 10 for vulnerability categories.",
 		"author": "Katie Paxton-Fear",
 		"badge": "InsiderPhD/Generic-University",
@@ -3063,7 +3037,7 @@
 	},
 	{
 		"url": "https://github.com/Croesus-K/InjectArena",
-		"name": "InjectArena (攻心)",
+		"name": "InjectArena (\u653b\u5fc3)",
 		"slug": "injectarena",
 		"collection": [
 			"offline",
@@ -3097,7 +3071,7 @@
 		],
 		"author": "Croesus-K",
 		"description": "Self-hostable Chinese-language LLM prompt injection CTF: five levels covering direct injection, data exfiltration, guarded prompts, indirect injection (RAG poisoning) and tool abuse, with dual attack/defense scoring, leaderboards and post-breach lessons mapped to the OWASP LLM Top 10 (2025). BYOK via any OpenAI-compatible API.",
-		"notes": "Run: docker compose up -d (image: ghcr.io/croesus-k/injectarena) or npm start; requires Node.js >= 22.13 for node:sqlite. BYOK: the operator supplies an OpenAI-compatible API key server-side. Warning: do not deploy publicly with a paid key. Judging is deterministic code — no LLM-as-judge.",
+		"notes": "Run: docker compose up -d (image: ghcr.io/croesus-k/injectarena) or npm start; requires Node.js >= 22.13 for node:sqlite. BYOK: the operator supplies an OpenAI-compatible API key server-side. Warning: do not deploy publicly with a paid key. Judging is deterministic code \u2014 no LLM-as-judge.",
 		"badge": "Croesus-K/InjectArena",
 		"last_contributed": "2026-12-20T09:47:11Z",
 		"stars": 3
@@ -3481,7 +3455,7 @@
 			"iOS"
 		],
 		"description": "MAS Crackmes (UnCrackable Apps): collection of mobile reverse engineering challenges from the OWASP Mobile Application Security Testing Guide (MASTG). Android and iOS apps used as examples in the MASTG; solve for practice or fun.",
-		"notes": "Downloads: GitHub OWASP/mastg Crackmes (Android UnCrackable L1–L4, DRM; iOS UnCrackable L1–L2). Overview: https://mas.owasp.org/crackmes/.",
+		"notes": "Downloads: GitHub OWASP/mastg Crackmes (Android UnCrackable L1\u2013L4, DRM; iOS UnCrackable L1\u2013L2). Overview: https://mas.owasp.org/crackmes/.",
 		"author": "OWASP",
 		"badge": "OWASP/owasp-mstg",
 		"stars": 13431,
@@ -3543,7 +3517,7 @@
 				"url": "https://github.com/webpwnized/mutillidae-docker"
 			}
 		],
-		"description": "OWASP Mutillidae II is a free, open-source, deliberately vulnerable web application providing a target for web-security training. Easy-to-use web hacking environment for labs, security enthusiasts, classrooms, CTF, and vulnerability assessment tools. Contains dozens of vulnerabilities and hints; covers OWASP Top Ten 2007–2017. Installable on LAMP, WAMP, XAMPP; pre-installed on SamuraiWTF and OWASP BWA.",
+		"description": "OWASP Mutillidae II is a free, open-source, deliberately vulnerable web application providing a target for web-security training. Easy-to-use web hacking environment for labs, security enthusiasts, classrooms, CTF, and vulnerability assessment tools. Contains dozens of vulnerabilities and hints; covers OWASP Top Ten 2007\u20132017. Installable on LAMP, WAMP, XAMPP; pre-installed on SamuraiWTF and OWASP BWA.",
 		"badge": "webpwnized/mutillidae",
 		"stars": 1539,
 		"last_contributed": "2026-09-24T23:04:06Z",
@@ -3781,7 +3755,7 @@
 			"OpenAPI"
 		],
 		"author": "APIsec University",
-		"description": "Banking without barriers. No hidden fees, no minimum balances, no nonsense. Your money is safe with us. Probably. This is a deliberately vulnerable app for API security training — not a real bank.",
+		"description": "Banking without barriers. No hidden fees, no minimum balances, no nonsense. Your money is safe with us. Probably. This is a deliberately vulnerable app for API security training \u2014 not a real bank.",
 		"categories": [
 			"free-form",
 			"single-player"
@@ -4613,7 +4587,7 @@
 			"JWT"
 		],
 		"description": "Datadog Security Labs repository of proof-of-concept exploits, malware samples, and technical demos. Includes vulnerable applications (e.g. JWT null signature vulnerable app, Spring4Shell) and PoCs for CVEs; for improving detections and security research.",
-		"notes": "Releases added for each new PoC. Use for detection improvement, TTP research, and discovering additional exploits. Not a single app—multiple PoCs and vulnerable demos.",
+		"notes": "Releases added for each new PoC. Use for detection improvement, TTP research, and discovering additional exploits. Not a single app\u2014multiple PoCs and vulnerable demos.",
 		"author": "DataDog",
 		"badge": "DataDog/security-labs-pocs",
 		"stars": 455,
@@ -4726,7 +4700,7 @@
 	},
 	{
 		"url": "https://solyd.com.br/p/introducao-ao-hacking-e-pentest-3/",
-		"name": "Solyd - Introdução ao Hacking e Pentest",
+		"name": "Solyd - Introdu\u00e7\u00e3o ao Hacking e Pentest",
 		"slug": "solyd-introdu-o-ao-hacking-e-pentest",
 		"collection": [
 			"online"
@@ -4736,7 +4710,7 @@
 			"Linux"
 		],
 		"author": "Solyd",
-		"description": "In Portuguese (Português) - Free online training with free online lab",
+		"description": "In Portuguese (Portugu\u00eas) - Free online training with free online lab",
 		"categories": [
 			"free-form",
 			"single-player"
@@ -5362,7 +5336,7 @@
 			"Bottle"
 		],
 		"description": "Example Python API (vAPI) vulnerable to common web API attacks: TLS, user enumeration, information exposure, authentication bypass, input validation, SQL injection, error handling, session management, encryption, command injection, regex DDoS. Token-based auth; /tokens and /user endpoints.",
-		"notes": "Docker: docker run -tid -p 8081:8081 --name api mkam/vulnerable-api-demo; API at port 8081. Test users user1–user9 / pass1–pass9, admin1/pass1.",
+		"notes": "Docker: docker run -tid -p 8081:8081 --name api mkam/vulnerable-api-demo; API at port 8081. Test users user1\u2013user9 / pass1\u2013pass9, admin1/pass1.",
 		"author": "Matthew Valdes",
 		"badge": "mattvaldes/vulnerable-api",
 		"stars": 70,
