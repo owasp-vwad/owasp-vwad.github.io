@@ -1,9 +1,9 @@
 {
-	"updated": "2026-12-20T05:02:18Z",
+	"updated": "2026-12-27T05:46:48Z",
 	"contributors": [
 		{
 			"login": "kingthorin",
-			"contributions": 395
+			"contributions": 399
 		},
 		{
 			"login": "bkimminich",
@@ -126,6 +126,10 @@
 			"contributions": 1
 		},
 		{
+			"login": "kagexai",
+			"contributions": 1
+		},
+		{
 			"login": "kOaDT",
 			"contributions": 1
 		},
@@ -211,6 +215,10 @@
 		},
 		{
 			"login": "yjaaidi",
+			"contributions": 1
+		},
+		{
+			"login": "ZeroDayFORGE-Lab",
 			"contributions": 1
 		}
 	]
