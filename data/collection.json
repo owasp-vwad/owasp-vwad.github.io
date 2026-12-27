@@ -4652,6 +4652,26 @@
 		]
 	},
 	{
+		"url": "https://kagex.ai/products/sentinelgoat",
+		"name": "SentinelGoat",
+		"slug": "sentinelgoat",
+		"collection": [
+			"online"
+		],
+		"technology": [
+			"LLM",
+			"RAG",
+			"Agent"
+		],
+		"author": "KageX",
+		"description": "Browser CTF with 15 AI wardens to attack: prompt injection, guardrail bypass, RAG and memory poisoning, MCP tool poisoning and multi-agent handoff.",
+		"notes": "Free. Needs a free account.",
+		"categories": [
+			"ctf",
+			"single-player"
+		]
+	},
+	{
 		"url": "https://github.com/albatroz001/ShopeVerse",
 		"name": "ShopeVerse",
 		"slug": "shopverse",
