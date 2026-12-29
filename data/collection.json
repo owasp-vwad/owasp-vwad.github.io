@@ -3338,6 +3338,40 @@
 		]
 	},
 	{
+		"url": "https://github.com/WRG-11/mcp-objauthz-lab",
+		"name": "MCP Object-Authz Lab",
+		"slug": "mcp-object-authz-lab",
+		"collection": [
+			"offline",
+			"container"
+		],
+		"categories": [
+			"code-review",
+			"guided-lessons",
+			"scanner-test",
+			"single-player"
+		],
+		"technology": [
+			"JavaScript",
+			"Node.js",
+			"Docker",
+			"MCP"
+		],
+		"references": [
+			{
+				"name": "download",
+				"url": "https://github.com/WRG-11/mcp-objauthz-lab"
+			},
+			{
+				"name": "guide",
+				"url": "https://github.com/WRG-11/mcp-objauthz-lab/blob/main/docs/scenarios.md"
+			}
+		],
+		"author": "WRG-11",
+		"description": "A vulnerable-by-design MCP server for practising object-level authorization bugs (BOLA / IDOR) in MCP tools. Twenty-two scenarios, each with a vulnerable build and a fixed build.",
+		"notes": "Run it locally only; do not put it on a reachable network. Needs Node.js 22 or newer (npm install && npm run poc), or build the included Dockerfile."
+	},
+	{
 		"url": "https://github.com/Excession-Labs/mcp-security-fixture",
 		"name": "MCP security fixture",
 		"slug": "mcp-security-fixture",
