@@ -3452,6 +3452,39 @@
 		]
 	},
 	{
+		"url": "https://sarathg.me/midas.html",
+		"name": "Midas",
+		"slug": "midas",
+		"collection": [
+			"offline",
+			"container"
+		],
+		"categories": [
+			"code-review",
+			"single-player",
+			"guided-lessons"
+		],
+		"technology": [
+			"Python",
+			"Flask",
+			"SQLite",
+			"Docker"
+		],
+		"references": [
+			{
+				"name": "download",
+				"url": "https://github.com/secretguard/midas"
+			},
+			{
+				"name": "guide",
+				"url": "https://sarathg.me/midas.html"
+			}
+		],
+		"author": "Sarath G",
+		"description": "Beginner-friendly API security lab with vulnerable and fixed versions of an online store. Covers broken object level authorization (BOLA), JWT flaws, unauthenticated admin routes, and debug data leaks.",
+		"notes": "From the repository's midas folder, run docker compose up --build -d. Vulnerable store: http://localhost:5000; fixed store: http://localhost:5001. Demo login: alice / alice123. Do not deploy publicly."
+	},
+	{
 		"url": "https://www.mobilehackinglab.com/hacking-labs",
 		"name": "Mobile Hacking Labs",
 		"slug": "mobile-hacking-labs",
