@@ -4400,6 +4400,29 @@
 		]
 	},
 	{
+		"url": "https://ransomleak.com/catalogue/application-security/",
+		"name": "RansomLeak",
+		"slug": "ransomleak",
+		"collection": [
+			"online",
+			"offline",
+			"platform"
+		],
+		"technology": [
+			"AWS",
+			"Kubernetes",
+			"Terraform",
+			"LLM"
+		],
+		"author": "RansomLeak",
+		"description": "Hosted hands-on security exercises. Learners exploit a deliberately vulnerable app in the browser, then work through the fix. Covers the OWASP Top 10 for web, API and mobile, plus separate exercises on AWS, Kubernetes and Terraform security and on LLM applications.",
+		"notes": "Free for individuals; no account needed. Everything runs in the browser, so there is nothing to deploy. Cloud exercises: https://ransomleak.com/catalogue/cloud-security/ LLM exercises: https://ransomleak.com/catalogue/ai-security/",
+		"categories": [
+			"single-player",
+			"guided-lessons"
+		]
+	},
+	{
 		"url": "https://ratchetstation.dev",
 		"name": "Ratchet Station",
 		"slug": "ratchet-station",
