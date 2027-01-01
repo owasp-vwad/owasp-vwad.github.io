@@ -5695,7 +5695,7 @@
 			}
 		],
 		"author": "Sarath G",
-		"description": "Deliberately vulnerable online shop with ten planted weaknesses, including SQL injection, stored cross-site scripting, insecure direct object references (IDOR) and unsafe file upload. Part of the Pandora lab, which runs it beside SonarQube and OWASP ZAP so learners can compare what static and dynamic scanning find and miss.",
+		"description": "Deliberately vulnerable online shop with ten planted weaknesses, including SQL injection, stored cross-site scripting, insecure direct object references (IDOR) and unsafe file upload. Part of the Pandora lab, which runs it beside SonarQube and ZAP so learners can compare what static and dynamic scanning find and miss.",
 		"notes": "From the repository root, run docker compose up -d --build for the shop with SonarQube and ZAP, or docker compose up -d --build vulnshop for the shop alone. Shop: http://localhost:5004. Demo login: alice@example.com / password123. Do not deploy publicly."
 	},
 	{
