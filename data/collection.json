@@ -21,6 +21,39 @@
 		]
 	},
 	{
+		"url": "https://sarathg.me/aegis.html",
+		"name": "Aegis",
+		"slug": "aegis",
+		"collection": [
+			"offline",
+			"container"
+		],
+		"categories": [
+			"code-review",
+			"single-player",
+			"guided-lessons"
+		],
+		"technology": [
+			"Python",
+			"Flask",
+			"MariaDB",
+			"Docker"
+		],
+		"references": [
+			{
+				"name": "download",
+				"url": "https://github.com/secretguard/aegis"
+			},
+			{
+				"name": "guide",
+				"url": "https://sarathg.me/aegis.html"
+			}
+		],
+		"author": "Sarath G",
+		"description": "Beginner-friendly secure coding lab: a small online store with seven deliberate flaws to find in the code, fix and verify. Covers broken access control, SQL injection, stored cross-site scripting (XSS), weak password rules, plain-text passwords, insecure deserialization and debug error pages.",
+		"notes": "From the repository root, run docker compose up --build -d. Store: http://localhost:5002; Adminer: http://localhost:5003. Demo logins: customer@aegistest.com / Password123! (customer), test@aegistest.com / Password123! (admin). Do not deploy publicly."
+	},
+	{
 		"url": "https://github.com/dhammon/ai-goat",
 		"name": "AI-Goat",
 		"slug": "ai-goat",
@@ -5630,6 +5663,40 @@
 		"badge": "cyberdes-security/vulnlm",
 		"stars": 3,
 		"last_contributed": "2026-12-01T14:40:10Z"
+	},
+	{
+		"url": "https://sarathg.me/pandora.html",
+		"name": "VulnShop",
+		"slug": "vulnshop",
+		"collection": [
+			"offline",
+			"container"
+		],
+		"categories": [
+			"code-review",
+			"single-player",
+			"guided-lessons",
+			"scanner-test"
+		],
+		"technology": [
+			"PHP",
+			"Laravel",
+			"MariaDB",
+			"Docker"
+		],
+		"references": [
+			{
+				"name": "download",
+				"url": "https://github.com/secretguard/pandora"
+			},
+			{
+				"name": "guide",
+				"url": "https://sarathg.me/pandora.html"
+			}
+		],
+		"author": "Sarath G",
+		"description": "Deliberately vulnerable online shop with ten planted weaknesses, including SQL injection, stored cross-site scripting, insecure direct object references (IDOR) and unsafe file upload. Part of the Pandora lab, which runs it beside SonarQube and OWASP ZAP so learners can compare what static and dynamic scanning find and miss.",
+		"notes": "From the repository root, run docker compose up -d --build for the shop with SonarQube and ZAP, or docker compose up -d --build vulnshop for the shop alone. Shop: http://localhost:5004. Demo login: alice@example.com / password123. Do not deploy publicly."
 	},
 	{
 		"url": "https://github.com/adamdoupe/WackoPicko",
